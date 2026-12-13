@@ -1,0 +1,13 @@
+{
+  "appId": "com.apexcanyon.racing3d",
+  "appName": "Apex Canyon 3D",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#0b0d13",
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  }
+}
