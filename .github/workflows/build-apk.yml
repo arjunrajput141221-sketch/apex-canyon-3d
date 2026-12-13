@@ -11,6 +11,8 @@ jobs:
           node-version: 20
       - run: npm install --legacy-peer-deps
       - run: npm run build
+      - run: rm -rf android
+      - run: npx cap add android
       - run: npx cap sync android
       - uses: actions/setup-java@v4
         with:
